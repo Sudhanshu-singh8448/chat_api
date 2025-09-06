@@ -1,0 +1,221 @@
+{
+  "info": {
+    "name": "RAISEC Career API",
+    "description": "Collection for testing the RAISEC Career Guidance API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/health",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "health"]
+        }
+      }
+    },
+    {
+      "name": "API Info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/api/info",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "info"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Realistic (R)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"R\",\n  \"question\": \"which course is good for me engineer or teacher\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Artistic (A)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"A\",\n  \"question\": \"Should I pursue graphic design or photography as a career?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Investigative (I)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"I\",\n  \"question\": \"Is data science or research better for my analytical mind?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Social (S)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"S\",\n  \"question\": \"Should I become a teacher or social worker?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Enterprising (E)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"E\",\n  \"question\": \"What business opportunities should I explore?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Career Guidance - Conventional (C)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"C\",\n  \"question\": \"Is accounting or administration right for me?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Error Test - Invalid Trait",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"X\",\n  \"question\": \"What should I do?\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    },
+    {
+      "name": "Error Test - Missing Fields",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"trait\": \"R\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:3000/api/career-guidance",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "3000",
+          "path": ["api", "career-guidance"]
+        }
+      }
+    }
+  ]
+}

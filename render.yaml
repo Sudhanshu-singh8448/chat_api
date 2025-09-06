@@ -1,0 +1,19 @@
+# RAISEC Career API - Render Deployment
+
+version: 1
+
+services:
+  - type: web
+    name: raisec-career-api
+    runtime: node
+    buildCommand: ./build.sh
+    startCommand: node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        fromService: true
+    scaling:
+      minInstances: 1
+      maxInstances: 3
